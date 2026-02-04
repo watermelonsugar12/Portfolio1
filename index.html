@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bernadette V. Bartolata | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+  :root {
+    --primary: #6366f1;
+    --secondary: #22d3ee;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --card: rgba(255,255,255,0.85);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #1e293b, #020617);
+    color: var(--light);
+    line-height: 1.6;
+  }
+
+  header {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(99,102,241,0.9), rgba(34,211,238,0.9));
+    clip-path: ellipse(120% 80% at 50% 20%);
+    padding: 4rem 2rem;
+  }
+
+  header h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  header p {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    opacity: 0.95;
+  }
+
+  nav {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.6rem 1.2rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.4);
+    backdrop-filter: blur(6px);
+    transition: all 0.3s ease;
+  }
+
+  nav a:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+  }
+
+  section {
+    padding: 6rem 2rem;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  h2 {
+    font-size: 2.3rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .about p {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    font-size: 1.05rem;
+    opacity: 0.9;
+  }
+
+  .skills ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1.5rem;
+    list-style: none;
+    margin-top: 3rem;
+  }
+
+  .skills li {
+    background: var(--card);
+    color: var(--dark);
+    padding: 1.2rem;
+    border-radius: 16px;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .skills li:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  }
+
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    margin-top: 3rem;
+  }
+
+  .project {
+    background: var(--card);
+    color: var(--dark);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+  }
+
+  .project:hover {
+    transform: translateY(-8px);
+  }
+
+  .project h3 {
+    margin-bottom: 0.5rem;
+  }
+
+  .contact {
+    text-align: center;
+  }
+
+  .contact a {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.8rem 1.8rem;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .contact a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(99,102,241,0.5);
+  }
+
+  footer {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: #020617;
+    color: #94a3b8;
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>Bernadette V. Bartolata</h1>
+    <p>Web Developer | Frontend & Backend Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate web developer who enjoys building clean, responsive, and user-friendly websites.
+      I focus on turning ideas into functional digital experiences using modern web technologies.
+      I am always eager to learn, improve my skills, and work on meaningful projects.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>Responsive Design</li>
+      <li>Git & GitHub</li>
+      <li>Basic Backend Development</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>A responsive portfolio website showcasing my skills, projects, and contact information.</p>
+      </div>
+      <div class="project">
+        <h3>Simple Web Application</h3>
+        <p>A basic web app demonstrating JavaScript functionality and clean UI design.</p>
+      </div>
+      <div class="project">
+        <h3>School / Practice Project</h3>
+        <p>A project created for learning purposes, focusing on layout, styling, and interactivity.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>If you'd like to work together or have any questions, feel free to reach out.</p>
+    <p>Email: <a href="va.bernadette2020@gmail.com">va.bernadette2020@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Bernadette V. Bartolata. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
